@@ -546,7 +546,7 @@ audio {
     font-family: var(--font-display);
     font-size: 1.6rem;
     font-style: italic;
-    font-weight: 700;
+    font-weight: 300;
     background: linear-gradient(90deg, var(--mid), var(--light));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
